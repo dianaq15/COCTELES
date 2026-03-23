@@ -1,0 +1,5 @@
+{"timestamp":"2026-03-23T15:52:55Z","level":"INFO","message":"Cat\u00e1logo cargado exitosamente","context":{"total_productos":6}}
+{"timestamp":"2026-03-23T15:53:24Z","level":"INFO","message":"Cat\u00e1logo cargado exitosamente","context":{"total_productos":6}}
+{"timestamp":"2026-03-23T15:53:26Z","level":"INFO","message":"Cat\u00e1logo cargado exitosamente","context":{"total_productos":6}}
+{"timestamp":"2026-03-23T15:53:27Z","level":"INFO","message":"Cat\u00e1logo cargado exitosamente","context":{"total_productos":6}}
+{"timestamp":"2026-03-23T15:53:31Z","level":"INFO","message":"Cat\u00e1logo cargado exitosamente","context":{"total_productos":6}}
